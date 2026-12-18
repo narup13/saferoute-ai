@@ -4,6 +4,14 @@
 All notable changes to SafeRoute AI will be documented here.
 
 ## [Unreleased]
+### Added
+- FastAPI backend initialization.
+- Versioned REST API endpoints.
+- Health monitoring endpoint.
+- Swagger and ReDoc documentation.
+- CORS configuration for React.
+- Automated backend API tests.
+- Python dependency requirements.
 
 ### Added
 - Initial project directory structure.
